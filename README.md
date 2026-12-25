@@ -1,4 +1,4 @@
-# Kora landing page
+# Iro landing page
 
 A single static page with no build step. GitHub Pages serves it from the root of the `main` branch.
 
