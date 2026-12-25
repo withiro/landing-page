@@ -37,7 +37,7 @@ nav a:not(.logo){text-decoration:none;min-height:44px;display:flex;align-items:c
 nav a:not(.logo):hover{text-decoration:underline;text-underline-offset:5px}
 .hero{padding:0 max(5vw,16px,(100vw - 1200px)/2) clamp(40px,5vw,72px)}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:24px 48px;align-items:center;padding-top:clamp(12px,2vw,28px)}
-.say{color:#fff}.say .btn{margin-top:32px;background:#fff;color:var(--ink)}.say .btn:hover{background:var(--peach)}
+.say .soon{cursor:default}.say .btn.soon:hover{background:#fff}.say{color:#fff}.say .btn{margin-top:32px;background:#fff;color:var(--ink)}.say a.btn:hover{background:var(--peach)}
 
 .ring{position:relative;aspect-ratio:1;width:100%;max-width:610px;margin-inline:auto}
 .ring>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -106,11 +106,11 @@ nav a:not(.logo):not(.go){display:none}
 </head>
 <body>
 <header class="sky hero" id="top">
-<nav><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="20" cy="13" r="9"/><circle cx="13.9" cy="23.5" r="9"/><circle cx="26.1" cy="23.5" r="9"/></g><circle cx="20" cy="20" r="3.2" fill="#b96f4b"/></svg>Iro</a><a href="#understands">What it understands</a><a href="#day">Its day</a><a href="#voice">Its voice</a><a class="go" href="#join">Add Iro</a></nav>
+<nav><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="20" cy="13" r="9"/><circle cx="13.9" cy="23.5" r="9"/><circle cx="26.1" cy="23.5" r="9"/></g><circle cx="20" cy="20" r="3.2" fill="#b96f4b"/></svg>Iro</a><a href="#understands">What it understands</a><a href="#day">Its day</a><a href="#voice">Its voice</a><a class="go" href="#join">Coming soon</a></nav>
 <div class="top">
 <div class="say"><h1>Trust, thoughtfully managed.</h1>
 <p class="lead">Iro is an AI steward for trusted groups. It helps run your group’s tasks on WhatsApp: events, dues, reminders and records.</p>
-<a class="btn" href="#join">Add Iro to your group</a></div>
+<span class="btn soon">Coming soon</span></div>
 <div class="ring" id="ring" role="img" aria-label="The agent at the centre of a circle of ten members, collecting an answer from each"><svg viewBox="0 0 100 100" id="wires" aria-hidden="true"></svg><div class="halo"></div><div class="sun"><div><b>Iro</b><span id="sum"></span></div></div></div>
 </div>
 <div class="job"><div class="tabs" role="group" aria-label="Choose a group" id="groups"></div><p><small>The committee asks</small><span id="ask"></span></p><p aria-live="polite"><small>What it does next</small><span id="then"></span></p></div>
@@ -161,13 +161,13 @@ nav a:not(.logo):not(.go){display:none}
 <div><dt>What do members need?</dt><dd>Just WhatsApp. If they have it, they’re ready.</dd></div>
 <div><dt>Who guides Iro?</dt><dd>Your own leaders. They give it jobs in the planning group and see everything it does.</dd></div>
 <div><dt>Who pays?</dt><dd>The group pays, and it’s free for every member.</dd></div>
-<div><dt>Where do we start?</dt><dd>Say hello on WhatsApp and hand over the first job.</dd></div>
+<div><dt>Where do we start?</dt><dd>Iro is not open to groups yet. It is coming soon.</dd></div>
 </dl>
 </section>
 
 <section class="band end" id="join">
 <div class="join">
-<div><h2>Iro is ready to meet your group</h2>
+<div><h2>Iro is coming soon to your group</h2>
 <ol><li><b>Say hello on WhatsApp</b>Tell Iro about your group and choose its voice.</li><li><b>Add Iro to your planning group</b>Your leaders hand over the first job.</li><li><b>Meet the members</b>Iro introduces itself to each person and gets to work.</li></ol></div>
 <div class="hello"><p>Your first message</p><div class="msg" id="first"></div><a class="btn contact" id="last" href="#join" hidden>Send it on WhatsApp</a></div>
 </div>
