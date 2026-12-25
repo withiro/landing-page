@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iro: trust, thoughtfully managed</title>
+<meta name="description" content="Add Iro to your trusted group to help automate and run tasks: events, dues, reminders and records, all on WhatsApp.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff9c66'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%23ffd3b8'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://withiro.github.io/landing-page/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Iro: trust, thoughtfully managed">
+<meta property="og:description" content="An AI agent that helps automate and run your group’s tasks: events, dues, reminders and records, on WhatsApp.">
+<meta property="og:url" content="https://withiro.github.io/landing-page/">
+<meta property="og:image" content="https://withiro.github.io/landing-page/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style>
+[hidden]{display:none!important}
+:root{color-scheme:light;--ink:#202522;--blue:#94502f;--peach:#e9e1d3;--line:#2025221f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.3vw,70px)}h2{font-size:clamp(32px,4.2vw,54px)}h3{font-size:22px;letter-spacing:-.02em;line-height:1.25}
+p{margin:0;max-width:58ch}a{color:inherit}button{font:inherit;cursor:pointer}
+.band{padding:clamp(64px,8.5vw,124px) max(5vw,16px,(100vw - 1200px)/2)}
+.lead{font-size:20px;line-height:1.5;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:10px 28px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none}
+.btn:hover{background:#000}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.sky{background:linear-gradient(#202522,#38453d 58%,#718477 86%,#e9e1d3)}
+nav{display:flex;align-items:center;gap:8px 32px;padding:18px 0;color:#fff}
+.logo{font-size:23px;font-weight:600;letter-spacing:-.03em;display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo svg{width:30px;height:30px}
+nav a:not(.logo){text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:not(.logo):hover{text-decoration:underline;text-underline-offset:5px}
+.hero{padding:0 max(5vw,16px,(100vw - 1200px)/2) clamp(40px,5vw,72px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:24px 48px;align-items:center;padding-top:clamp(12px,2vw,28px)}
+.say{color:#fff}.say .btn{margin-top:32px;background:#fff;color:var(--ink)}.say .btn:hover{background:var(--peach)}
+
+.ring{position:relative;aspect-ratio:1;width:100%;max-width:610px;margin-inline:auto}
+.ring>svg{position:absolute;inset:0;width:100%;height:100%}
+.ring line{stroke:#fff;stroke-width:.45;stroke-dasharray:50;stroke-dashoffset:50;transition:stroke-dashoffset .5s}
+.ring line.on{stroke-dashoffset:0}
+.sun{position:absolute;left:50%;top:50%;width:37%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 50% 42%,#fff 48%,#f3ede2 72%,#d9a98d);display:grid;place-items:center;text-align:center;padding:4.5%;font-size:clamp(15px,1.45vw,19px);line-height:1.25;text-wrap:balance;font-weight:500;color:var(--ink)}
+.halo{position:absolute;left:50%;top:50%;width:62%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fffb 40%,#fff0 70%);animation:br 5s ease-in-out infinite alternate}
+@keyframes br{from{transform:scale(.94)}to{transform:scale(1.12)}}
+.who{position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:5px;width:23%}
+.who span{width:clamp(48px,4.8vw,60px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:600;letter-spacing:-.02em;font-size:clamp(13px,1.2vw,15px);color:var(--ink);border:2px solid #fff}
+.who em{font-style:normal;font-size:14px;line-height:1.2;background:#fff;border-radius:99px;padding:5px 11px;white-space:nowrap;opacity:0;transform:translateY(-6px);transition:.35s}
+.who.on em{opacity:1;transform:none}.who.wait em{background:var(--ink);color:#fff}
+.job{background:#fff;border-radius:22px;padding:14px;margin-top:30px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:10px 28px;align-items:center;box-shadow:0 20px 60px #94502f2e}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{min-height:46px;padding:0 18px;border:0;border-radius:99px;background:#2025220d;color:var(--ink);font-weight:500}
+.tabs button:hover{background:#2025221f}.tabs [aria-pressed=true]{background:var(--blue);color:#fff}
+.job p{line-height:1.4}.job small{display:block;font-size:14px;color:#202522b3}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.reads{margin-top:52px;border-top:1px solid var(--line)}
+.reads div{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.1fr);gap:28px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.reads q{font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em;line-height:1.3;quotes:"“" "”"}
+.reads small{display:block;font-size:15px;color:#202522a6;margin-bottom:6px}
+.reads svg{width:44px}
+.reads p{color:var(--ink)}.reads b{display:block;font-weight:600;color:var(--blue);font-size:19px}
+
+.day{background:var(--ink);color:#fff}
+.day ol{list-style:none;margin:54px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;position:relative}
+.day ol::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;border-radius:3px;background:linear-gradient(90deg,#ffd3b8,#718477 45%,#94502f 80%,#b96f4b)}
+.day li{padding-top:42px;position:relative}
+.day li::before{content:"";position:absolute;top:0;left:0;width:25px;height:25px;border-radius:50%;background:radial-gradient(circle,#fff 40%,#d9a98d);border:4px solid var(--ink)}
+.day time{font-size:30px;font-weight:500;letter-spacing:-.03em;display:block;margin-bottom:8px}
+
+.voice{background:var(--peach);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:center}
+.voice .tabs{margin-top:28px}.voice .tabs button{background:#ffffffa6}.voice .tabs [aria-pressed=true]{background:var(--ink)}
+.msg{background:#fff;border-radius:6px 28px 28px 28px;padding:clamp(24px,3vw,38px);font-size:clamp(20px,2vw,25px);line-height:1.4;letter-spacing:-.015em;min-height:270px;box-shadow:0 24px 60px #20252226}
+.msg b{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:14px}
+.msg i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff 30%,#d9a98d 66%,#b96f4b)}
+
+.kin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:52px;gap:28px}
+.kin div{border-top:3px solid var(--blue);padding-top:18px}.kin p{margin-top:8px}
+.faq{padding-top:0}
+.faq dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px;margin:36px 0 0}
+.faq dl div{border-top:1px solid var(--line);padding:20px 0 26px}
+dt{font-weight:600;font-size:19px}dd{margin:4px 0 0}
+.end{padding-bottom:0;background:linear-gradient(#fff,#e9e1d3 26%,#a8b5ab 62%,#4c5e52)}
+.join{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px 72px;align-items:center}
+.join ol{margin:36px 0 0;padding:0;list-style:none}.join li{padding:18px 0;border-top:1px solid #20252233}.join li b{display:block;font-size:20px;font-weight:600}
+.hello>p{font-weight:600;margin-bottom:12px}.hello .msg{min-height:0;border-radius:28px 6px 28px 28px;box-shadow:0 24px 60px #94502f40}.hello .btn{margin-top:22px}
+.sun b{display:block;font-weight:600;font-size:1.15em;margin-bottom:3px;overflow-wrap:anywhere}
+
+.foot{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font-size:15px;color:#fff;padding:clamp(80px,11vw,160px) 0 26px}
+@media(max-width:1000px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:18px}.job .tabs{grid-column:1/-1}.kin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+.top,.voice,.join{grid-template-columns:minmax(0,1fr)}.ring{max-width:540px}
+nav a:not(.logo):not(.go){display:none}
+.day ol{grid-template-columns:minmax(0,1fr);gap:0}.day ol::before{left:11px;right:auto;top:8px;bottom:40px;width:3px;height:auto;background:linear-gradient(#ffd3b8,#718477 45%,#94502f 80%,#b96f4b)}.day li{padding:0 0 30px 46px}.day time{font-size:25px;line-height:1;margin-bottom:6px}
+}
+@media(max-width:600px){
+.job,.faq dl{grid-template-columns:minmax(0,1fr)}.tabs button{padding:0 15px}
+.ring{margin-top:14px}.who em{font-size:13px;padding:4px 8px}.sun{width:41%;font-size:15px}.who span{width:46px}
+.reads div{grid-template-columns:minmax(0,1fr);gap:12px}.reads svg{width:26px;transform:rotate(90deg)}
+.kin{grid-template-columns:minmax(0,1fr)}.msg{min-height:300px}
+}
+</style>
+</head>
+<body>
+<header class="sky hero" id="top">
+<nav><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="20" cy="13" r="9"/><circle cx="13.9" cy="23.5" r="9"/><circle cx="26.1" cy="23.5" r="9"/></g><circle cx="20" cy="20" r="3.2" fill="#b96f4b"/></svg>Iro</a><a href="#understands">What it understands</a><a href="#day">Its day</a><a href="#voice">Its voice</a><a class="go" href="#join">Add Iro</a></nav>
+<div class="top">
+<div class="say"><h1>Trust, thoughtfully managed.</h1>
+<p class="lead">Iro is an AI steward for trusted groups. It helps run your group’s tasks on WhatsApp: events, dues, reminders and records.</p>
+<a class="btn" href="#join">Add Iro to your group</a></div>
+<div class="ring" id="ring" role="img" aria-label="The agent at the centre of a circle of ten members, collecting an answer from each"><svg viewBox="0 0 100 100" id="wires" aria-hidden="true"></svg><div class="halo"></div><div class="sun"><div><b>Iro</b><span id="sum"></span></div></div></div>
+</div>
+<div class="job"><div class="tabs" role="group" aria-label="Choose a group" id="groups"></div><p><small>The committee asks</small><span id="ask"></span></p><p aria-live="polite"><small>What it does next</small><span id="then"></span></p></div>
+</header>
+
+<main>
+<section class="band" id="understands">
+<h2>It understands how your people talk</h2>
+<p class="lead">Members reply the way they always have. Iro works out what they mean and what should happen.</p>
+<div class="reads">
+<div><p><small>Kojo</small><q>Chale I’ll pass small after work</q></p><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 10H41M33 2L41 10L33 18" fill="none" stroke="#94502f" stroke-width="2.5"/></svg><p><b>Coming, arriving late</b>Counts Kojo in and tells the organisers to keep a plate.</p></div>
+<div><p><small>Adwoa</small><q>I sent it on Friday oo, check</q></p><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 10H41M33 2L41 10L33 18" fill="none" stroke="#94502f" stroke-width="2.5"/></svg><p><b>Says the dues are paid</b>Finds the MoMo payment, matches it to Adwoa and sends the receipt.</p></div>
+<div><p><small>Yaw</small><q>Sorry, been at the hospital with my mum all week</q></p><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 10H41M33 2L41 10L33 18" fill="none" stroke="#94502f" stroke-width="2.5"/></svg><p><b>Needs people, and space</b>Pauses Yaw’s reminders and asks if the welfare lead may call.</p></div>
+</div>
+</section>
+
+<section class="band day" id="day">
+<h2>A full day’s admin, done</h2>
+<ol>
+<li><time>6:30am</time>Wishes Abena a happy birthday, by name.</li>
+<li><time>9:00am</time>Matches the morning’s MoMo payments to members and sends receipts.</li>
+<li><time>1:00pm</time>Checks in with the four people still to answer about Saturday.</li>
+<li><time>5:45pm</time>Drafts the weekend announcement for the committee.</li>
+<li><time>8:00pm</time>Sends the leaders a short summary: who’s in, what’s paid, who needs a call.</li>
+</ol>
+</section>
+
+<section class="band voice" id="voice">
+<div><h2>Give it a voice your group will know</h2>
+<p class="lead">Let Iro speak like the respected elder, the sharp organiser, or your old school’s mascot.</p>
+<div class="tabs" role="group" aria-label="Choose a voice" id="voices"></div></div>
+<div class="msg" aria-live="polite"><b><i></i>Iro</b><span id="vt"></span></div>
+</section>
+
+<section class="band">
+<h2>Made for groups built on trust</h2>
+<div class="kin">
+<div><h3>Alumni associations</h3><p>Homecomings, dues, school projects and year groups that stay in touch.</p></div>
+<div><h3>Churches</h3><p>Volunteers, harvests, welfare visits and a welcome for every new face.</p></div>
+<div><h3>Families</h3><p>Funerals, weddings, birthdays and the contributions behind them.</p></div>
+<div><h3>Savings circles</h3><p>Who has paid in, whose turn it is and a clear record for all.</p></div>
+</div>
+</section>
+
+<section class="band faq" id="questions">
+<h2>Good to know</h2>
+<dl>
+<div><dt>What do members need?</dt><dd>Just WhatsApp. If they have it, they’re ready.</dd></div>
+<div><dt>Who guides Iro?</dt><dd>Your own leaders. They give it jobs in the planning group and see everything it does.</dd></div>
+<div><dt>Who pays?</dt><dd>The group pays, and it’s free for every member.</dd></div>
+<div><dt>Where do we start?</dt><dd>Say hello on WhatsApp and hand over the first job.</dd></div>
+</dl>
+</section>
+
+<section class="band end" id="join">
+<div class="join">
+<div><h2>Iro is ready to meet your group</h2>
+<ol><li><b>Say hello on WhatsApp</b>Tell Iro about your group and choose its voice.</li><li><b>Add Iro to your planning group</b>Your leaders hand over the first job.</li><li><b>Meet the members</b>Iro introduces itself to each person and gets to work.</li></ol></div>
+<div class="hello"><p>Your first message</p><div class="msg" id="first"></div><a class="btn contact" id="last" href="#join" hidden>Send it on WhatsApp</a></div>
+</div>
+<footer class="foot"><span>Iro. Trust, thoughtfully managed.</span><a href="#top">Back to top</a></footer>
+</section>
+</main>
+
+<script>
+{
+// The contact WhatsApp number in international form, digits only. While empty, the last button stays hidden.
+const WHATSAPP='';
+const $=i=>document.getElementById(i);
+const names=['Ama','Kofi','Efua','Yaw','Esi','Kojo','Adwoa','Kwame','Abena','Nii'];
+const skin=['#ecd9cb','#ffe7a8','#c9f0dc','#ffc2cf','#d5e0ff','#ffb98f','#e9f5b5','#bfe6ff','#ffdcea','#ffeccf'];
+// A leading * marks someone still to answer.
+const groups=[
+{n:'Alumni',ask:'“Homecoming is Saturday 13 March. Who’s in?”',sum:'7 coming, 2 away, 1 to ask again',then:'Asks Nii again tonight and gives the caterer the number.',a:['Yes!','Plus two','I’m in','Away','Yes','Late, but yes','Coming','Travelling','Yes','*Asking again']},
+{n:'Church',ask:'“Who can help with Sunday’s harvest lunch?”',sum:'Food, drinks and chairs covered',then:'Finds one more driver and sends each helper their time.',a:['Jollof','Drinks','Chairs','Setting up','Stew','Driving','Salad','Cleaning','Cake','*Asking again']},
+{n:'Family',ask:'“Grandma turns 80 in June. What can everyone do?”',sum:'Hall, cake and music sorted. All ten in',then:'Starts a shared plan and keeps it a surprise.',a:['The cake','The hall','Photos','Music','Cooking','Transport','Flowers','Speech','Cooking','Drinks']},
+{n:'Savings circle',ask:'“January contributions are due. Where are we?”',sum:'8 of 10 paid. Esi collects this month',then:'Sends eight receipts and two gentle reminders.',a:['Paid','Paid','Paid','*Reminded','Paid','Paid','Paid','Paid','*Reminded','Paid']}];
+const at=names.map((_,i)=>{const t=(i/10)*Math.PI*2-Math.PI/2;return[50+41*Math.cos(t),48+41*Math.sin(t)]});
+$('wires').innerHTML=at.map(([x,y])=>`<line x1="50" y1="50" x2="${x}" y2="${y}"/>`).join('');
+$('ring').insertAdjacentHTML('beforeend',names.map((n,i)=>`<div class="who" style="left:${at[i][0]}%;top:${at[i][1]+3}%"><span style="background:${skin[i]}">${n}</span><em></em></div>`).join(''));
+const who=[...document.querySelectorAll('.who')],wire=[...document.querySelectorAll('#wires line')];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let timers=[];
+function show(k){
+  const g=groups[k];timers.forEach(clearTimeout);timers=[];
+  [...$('groups').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
+  $('ask').textContent=g.ask;$('then').textContent=g.then;
+  const done=i=>{who[i].classList.add('on');wire[i].classList.add('on')};
+  who.forEach((w,i)=>{const t=g.a[i],wait=t[0]==='*';w.className='who'+(wait?' wait':'');wire[i].classList.remove('on');w.querySelector('em').textContent=wait?t.slice(1):t;if(calm)done(i);else timers.push(setTimeout(done,250+i*170,i))});
+  if(calm)$('sum').textContent=g.sum;else{$('sum').textContent='Asking everyone';timers.push(setTimeout(()=>$('sum').textContent=g.sum,2150))}
+}
+$('groups').innerHTML=groups.map((g,i)=>`<button id="g-${i}">${g.n}</button>`).join('');
+[...$('groups').children].forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+show(0);
+const voices=[
+['Respected elder','Good evening, Efua. I hope the children are well. The dues for this year are still open on your side. Whenever you are ready, I will help you settle it.'],
+['Sharp organiser','Hi Efua, your 2027 dues are open: GH₵ 200. Reply PAY and I’ll send the MoMo prompt. It takes about a minute.'],
+['School mascot','Efua! The pride is almost complete. Your GH₵ 200 gets us one step closer to beating the ’97 group. Shall I send the MoMo prompt?']];
+function speak(k){[...$('voices').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k));$('vt').textContent=voices[k][1]}
+$('voices').innerHTML=voices.map((v,i)=>`<button id="v-${i}">${v[0]}</button>`).join('');
+[...$('voices').children].forEach((b,i)=>b.addEventListener('click',()=>speak(i)));
+speak(0);
+const kinds=['alumni group','church group','family group','savings circle'];
+function hello(i){
+  const hi=`Hello Iro! We’d like to add you to our ${kinds[i]}.`;
+  $('first').textContent=hi;
+  if(WHATSAPP){$('last').hidden=false;$('last').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(hi)}`}
+}
+[...$('groups').children].forEach((b,i)=>b.addEventListener('click',()=>hello(i)));
+hello(0);
+}
+</script>
+</body></html>
